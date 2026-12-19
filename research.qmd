@@ -1,0 +1,18 @@
+---
+title: "Research"
+toc: false
+---
+
+::: panel-tabset
+## Peer Reviewed Articles
+
+Jesus, S. (2023) Freedom and Anxiety: A Psychoanalytic Exploration of the Super-ego in the Postmodern Era. *Trends in Psychol.*  <https://doi.org/10.1007/s43076-023-00303-w>
+
+## Under Review
+
+Jesus, S. & Arikan, G. (2026) Status Misperceptions and Welfare Opposition among Low-Income Groups.
+
+## Working Papers
+
+Jesus, S. (2026) Not Like Them: Social Identity and Welfare Attitudes Among Low-Income Individuals.
+:::

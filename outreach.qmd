@@ -1,0 +1,29 @@
+---
+title: "Outreach"
+toc: false
+---
+
+::: panel-tabset
+## Conferences
+
+**Not Like Them: Social Identity and Welfare Opposition Among Low-Income Groups**\
+[Political Studies Association of Ireland · Cork · 2026]{.venue}
+
+**Not Like Them: Social Identity and Welfare Opposition Among Low-Income Groups**\
+[ISPP Annual Meeting · Newcastle upon Tyne · 2026]{.venue}
+
+**Understanding Welfare Opposition among Low-income Earners: The Role of Positive Distinctiveness**\
+[ISPP Annual Meeting · Prague · 2025]{.venue}
+
+## Seminars & Invited Talks
+
+**Status Misperceptions and Welfare Opposition Among Low-Income Groups**\
+[SPIDER - Social Psychology Seminar at ICS-UL · Lisbon · 2026]{.venue}
+
+**Not Like Them: Social Identity and Welfare Opposition Among Low-Income Groups**\
+[SPARC - Social and Political Attitudes: Resilience and Change, ICS-UL · Lisbon · 2026]{.venue}
+
+## Media & Public Outreach
+
+Jesus, S. (2022) **Who does not want fundamental rights?**, Público, P3. <https://www.publico.pt/2022/04/06/p3/cronica/nao-quer-direitosfundamentais-2000713>
+:::

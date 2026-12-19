@@ -1,0 +1,32 @@
+project:
+  type: website
+  resources:
+    - cvjesus.pdf
+
+website:
+  title: "Sofia Jesus"
+  favicon: profile.png
+
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: research.qmd
+        text: Research
+      - href: outreach.qmd
+        text: Outreach
+      - href: teaching.qmd
+        text: Teaching
+      - href: experience.qmd
+        text: Experience
+      - href: cv.qmd
+        text: CV
+        
+format:
+  html:
+    theme: minty
+    css: styles.css
+    toc: false
+
+editor: visual
+
