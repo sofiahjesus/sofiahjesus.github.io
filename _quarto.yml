@@ -6,7 +6,7 @@ project:
 website:
   title: "Sofia Jesus"
   favicon: profile.png
-
+  
   navbar:
     left:
       - href: index.qmd
